@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# FAISS + data
+index.bin
+meta.pkl
+
+# OS
+.DS_Store
+
+# Logs
+*.log
